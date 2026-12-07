@@ -1,36 +1,22 @@
 # MegaNews
 
-PHP news-publishing CMS with public article pages and an administrative dashboard. The project includes category browsing, author pages, search, and management screens for posts, categories, and users.
+A PHP news publishing project with public article pages and an administration area. Readers can browse news by category or author, search for stories, and open individual articles. The admin pages provide tools for managing posts, categories, and users.
 
-## Features
+## Project files
 
-- Browse news by category or author and open individual articles.
-- Search published content.
-- Manage posts, categories, and users through the administration area.
+- `index.php`, `single.php`, `category.php`, `author.php`, and `search.php` provide the public pages.
+- `admin/` contains the login and content management pages.
+- `header.php`, `footer.php`, and `sidebar.php` are shared page components.
+- `css/`, `fonts/`, and `images/` contain the frontend resources.
 
-## Project structure
+## Run it locally
 
-- `index.php`, `single.php`, `category.php`, `author.php`, `search.php` — public pages.
-- `admin/` — authentication, configuration, and content-management screens.
-- `header.php`, `footer.php`, `sidebar.php` — shared page components.
-- `css/`, `fonts/`, `images/` — frontend resources.
+Use a local server with PHP enabled. Review the PHP includes and database configuration before starting the project. The supplied files do not include a SQL schema or database backup, so the original database structure must be recovered before the application can be tested fully.
 
-## Technology
+## Hosting
 
-PHP.
-
-## Local setup
-
-Use a PHP-capable local server. Review the PHP includes and database configuration before running. No SQL schema or seed dump was supplied, so a working database cannot be recreated from this archive alone. Recover the original schema before testing the full application.
-
-## Deployment
-
-Use a PHP-capable host and the database expected by the application. GitHub Pages cannot execute PHP. Do not deploy the source as a functional static news application.
-
-## Repository contents
-
-Source files and supplied assets are retained. Generated build output and Python caches are excluded. Keep private credentials in local environment configuration.
+The application needs a PHP-capable host and its expected database. GitHub Pages cannot run PHP, so this repository is source hosting only.
 
 ## License
 
-No project license was supplied. Review ownership and third-party asset licenses before redistribution.
+No license file was included with the project. Review ownership and third-party asset permissions before redistributing it.

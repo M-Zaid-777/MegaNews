@@ -1,6 +1,6 @@
 # MegaNews
 
-A PHP news publishing project with public article pages and an administration area. Readers can browse news by category or author, search for stories, and open individual articles. The admin pages provide tools for managing posts, categories, and users.
+A PHP news-site project with public page templates and an administration interface. The supplied pages cover news listings by category or author, search, individual articles, and admin screens for posts, categories, and users.
 
 ## Project files
 
@@ -11,7 +11,7 @@ A PHP news publishing project with public article pages and an administration ar
 
 ## Run it locally
 
-Use a local server with PHP enabled. Review the PHP includes and database configuration before starting the project. The supplied files do not include a SQL schema or database backup, so the original database structure must be recovered before the application can be tested fully.
+Use a local server with PHP enabled. The supplied `admin/config.php` file is empty, and there is no SQL schema or database backup. Restore the database connection and schema before expecting the pages to work with stored content. Review the form handlers before relying on the admin screens as a working content-management system.
 
 ## Hosting
 
